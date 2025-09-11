@@ -17,3 +17,178 @@ a {
 li {
     list-style: none;
 }
+
+
+.table__header {
+    color: rgb(255, 255, 255);
+    width: 300px;
+    border-collapse: collapse;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: start;
+    margin: auto;
+    max-width: 1400px;
+}
+
+.table__data {
+    color: black;
+    width: 300px;
+    border-collapse: collapse;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: start;
+    font-family: fantasy;
+    transition: background 0.3s;
+}
+
+.table__data2 {
+    color: black;
+    width: 300px;
+    border-collapse: collapse;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: start;
+    font-family: fantasy;
+    background-color: lightgrey;
+    transition: background 0.3s;
+}
+
+.table__head {
+    background-color: green;
+}
+
+.table__year {
+    color: #000000;
+    font-family: fantasy;
+    font-size: 14px;
+    width: 30px;
+    border-collapse: collapse;
+    border: 1px solid black;
+    text-align: center;
+    transition: color 0.3s;
+
+}
+
+.table__year2 {
+    color: black;
+    font-family: fantasy;
+    font-size: 14px;
+    width: 30px;
+    border-collapse: collapse;
+    border: 1px solid black;
+    text-align: center;
+    background-color: lightgrey;
+    transition: color 0.3s;
+}
+
+.table__data:hover {
+
+    cursor: pointer;
+    background: linear-gradient(to left, rgba(255, 255, 255, 1) 0%, rgba(173, 216, 230, 1) 100%);
+}
+
+.table__data2:hover {
+    background: linear-gradient(to left, rgba(255, 255, 255, 1) 0%, rgba(173, 216, 230, 1) 100%);
+    cursor: pointer;
+}
+
+.table__year:hover {
+    background-color: lightblue;
+    color: #f39c12;
+    cursor: pointer;
+}
+
+.table__year2:hover {
+    background-color: lightblue;
+    color: #f39c12;
+    cursor: pointer;
+}
+
+
+.intro__wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 500px;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.intro {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.table__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffff;
+    color: black;
+    flex-direction: column;
+    margin: auto;
+    max-width: 1400px;
+}
+
+.table__body {
+    color: black;
+}
+
+.table__source {
+    font-size: 14px;
+    font-family: fantasy;
+    display: flex;
+    gap: 5px;
+    color: black;
+}
+
+
+
+
+
+table {
+    border: 1px solid black;
+    font-size: 19px;
+
+
+
+}
+
+.table__link {
+    color: #007bff;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-family: cursive;
+}
+
+.table__link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.link {
+    display: flex;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.intro__title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: black;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    background-color: #ffffff;
+    
+}
+
+
+
